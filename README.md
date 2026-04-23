@@ -1,21 +1,21 @@
 # Airbnb-NYC-Dashboard
 Airbnb NYC Dashboard
 
-📊 Project Overview
+## Project Overview
 
 This project analyzes Airbnb listings in New York City using Microsoft Power BI.
 The dashboard provides insights into pricing, listings distribution, reviews, and trends.
 
 ---
 
-📁 Dataset
+## Dataset
 
 - Name: New York City Airbnb Open Data
 - Source: Kaggle
 
 ---
 
-🎯 Objectives
+## Objectives
 
 - Analyze distribution of Airbnb listings across NYC
 - Understand pricing differences by room type
@@ -24,15 +24,15 @@ The dashboard provides insights into pricing, listings distribution, reviews, an
 
 ---
 
-📊 Dashboard Features
+## Dashboard Features
 
-🔹 KPI Cards
+## KPI Cards
 
 - Total Listings
 - Average Price
 - Total Reviews
 
-🔹 Visualizations
+## Visualizations
 
 - Bar Chart – Average Price by Room Type
 - Pie Chart – Listings by Neighbourhood Group
@@ -40,13 +40,13 @@ The dashboard provides insights into pricing, listings distribution, reviews, an
 - Map – Listings by Location
 - Table – Detailed data view
 
-🔹 Filters (Slicers)
+## Filters (Slicers)
 
 - Host Name
 - Room Type
 - Neighbourhood Group
 
-🔹 Interactivity
+## Interactivity
 
 - Page navigation buttons
 - Reset filters option
@@ -54,7 +54,7 @@ The dashboard provides insights into pricing, listings distribution, reviews, an
 
 ---
 
- Key Insights
+## Key Insights
 
 - Manhattan and Brooklyn have the highest number of listings
 - Entire home/apartment listings are the most expensive
@@ -64,10 +64,20 @@ The dashboard provides insights into pricing, listings distribution, reviews, an
 
 ---
 
-video explanation
+## Video Explanation
+
+A Video Demostation Explainig:
+
+Data Cleaning Steps
+
+Dashboard Visuals
+
+Insights and Analysis
+
+  Watch Video: https://drive.google.com/file/d/19cfAWwEX3e4zve3zF9ihg53P6xdeCQMl/view?usp=sharing
 
 
- Design
+## Design
 
 - Theme: Clean red (Airbnb style)
 - Simple and user-friendly layout
@@ -75,7 +85,7 @@ video explanation
 
 ---
 
- Tools Used
+## Tools Used
 
 - Microsoft Power BI
 - Data cleaning and transformation
@@ -85,7 +95,7 @@ video explanation
 
 ---
 
- Conclusion
+## Conclusion
 
 This dashboard helps to understand Airbnb market trends in New York City.
 It provides useful insights for pricing strategies, demand patterns, and customer behavior
